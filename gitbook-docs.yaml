@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+# Don't change "key": GitBook would treat it as a new, separate wiki.
+site:
+  title: ChaoBot Wiki
+  structure:
+    - type: space
+      key: space-chaobot-wiki
+      title: ChaoBot Wiki
+      path: docs
+      default: true
+      content:
+        directory: ./
