@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: ChaoBot Wiki
+  title: ChaoBot Docs
   structure:
     - type: space
       key: space-chaobot-wiki
