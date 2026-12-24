@@ -46,6 +46,8 @@
 * [Streaks](plugins/streaks.md)
 * [Weekly Recap](plugins/weekly-recap.md)
 * [Daily Puzzle](plugins/daily-puzzle.md)
+* [Games](plugins/games.md)
+* [Mafia](plugins/mafia.md)
 
 ## Roblox
 

@@ -6,7 +6,7 @@ generated: "Made by npm run wiki:pages in the ChaoBot repo. Edits here are repla
 
 # Command Reference
 
-ChaoBot has **48 slash commands**. Type `/` in Discord to see them, or use the text prefix (`cb!` by default) where your server has it turned on: `cb!warn @user spamming` runs `/warn`.
+ChaoBot has **51 slash commands**. Type `/` in Discord to see them, or use the text prefix (`cb!` by default) where your server has it turned on: `cb!warn @user spamming` runs `/warn`.
 
 `<option>` is required and `[option]` is optional. Server admins can rename the prefix, turn commands off, or limit them to certain roles and channels on the dashboard's **Commands** page.
 
@@ -46,6 +46,9 @@ ChaoBot has **48 slash commands**. Type `/` in Discord to see them, or use the t
 | [`/qotd`](#qotd) | Question of the Day | Manage Server | Question of the Day: queue questions for ChaoBot to post, one a day. |
 | [`/streak`](#streak) | Streaks | Everyone | Daily streaks in this server. |
 | [`/puzzle`](#puzzle) | Daily Puzzle | Everyone | Play today's Chaos Code: everyone gets the same code to crack. |
+| [`/games`](#games) | Games | Everyone | Learn the games, and see ratings and rankings. |
+| [`/play`](#play) | Games | Everyone | Play chess, checkers, Connect Four, minesweeper or tic-tac-toe. |
+| [`/mafia`](#mafia) | Mafia | Everyone | A party game: find the Mafia among you before they get everyone. |
 | [`/poll`](#poll) | Polls | Moderators | Create polls. |
 | [`/giveaway`](#giveaway) | Giveaways | Manage Server | Run giveaways: members enter with a button and ChaoBot draws the winners. |
 | [`/suggest`](#suggest) | Suggestions | Everyone | Suggest something for this server. Everyone can vote on it. |
@@ -621,6 +624,68 @@ Who can use it: **Everyone**
 | Option | Type | Required | Details |
 | --- | --- | --- | --- |
 | `view` | text | No | Play (the default), your stats, or how this server is doing today Choices: `Play`, `My stats`, `This server today`. |
+
+## Games
+
+### /games
+
+Learn the games, and see ratings and rankings.
+
+Who can use it: **Everyone**
+
+```
+/games learn <game>
+/games stats [user]
+/games top <game> [where]
+/games visibility <name>
+```
+
+| Subcommand | What it does |
+| --- | --- |
+| `learn` | A short tutorial, step by step. |
+| `stats` | Your ratings, or someone else's. |
+| `top` | The best players of a game. |
+| `visibility` | Show or hide your name on the public rankings. |
+
+### /play
+
+Play chess, checkers, Connect Four, minesweeper or tic-tac-toe.
+
+Who can use it: **Everyone**
+
+```
+/play <game> [opponent] [pace]
+```
+
+| Option | Type | Required | Details |
+| --- | --- | --- | --- |
+| `game` | text | Yes | What to play Choices: `Chess`, `Checkers`, `Connect Four`, `Minesweeper`, `Tic-Tac-Toe`. |
+| `opponent` | user | No | Challenge someone. Leave empty to find a match, play the computer, or ask the channel |
+| `pace` | text | No | How fast a challenge is played (Live unless you change it) Choices: `Live: a clock for each player`, `Relaxed: a day for every move`. |
+
+## Mafia
+
+### /mafia
+
+A party game: find the Mafia among you before they get everyone.
+
+Who can use it: **Everyone**
+
+```
+/mafia start [mode]
+/mafia leave
+/mafia stop
+/mafia stats [user]
+/mafia rules
+```
+
+| Subcommand | What it does |
+| --- | --- |
+| `start` | Open a lobby that people can join (5 to 20 players). |
+| `leave` | Walk out of the game you're in. |
+| `stop` | Stop the game in this channel (the host or a moderator). |
+| `stats` | Who wins the most in this server. |
+| `rules` | How to play, step by step. |
 
 ## Polls
 

@@ -89,6 +89,8 @@ ChaoBot keeps your Discord server safe, organised and active. Moderation, server
 | [Streaks](plugins/streaks.md) | A reason to come back every day. |
 | [Weekly Recap](plugins/weekly-recap.md) | Your server's week in one picture. |
 | [Daily Puzzle](plugins/daily-puzzle.md) | One code to crack a day, the same for everyone. |
+| [Games](plugins/games.md) | Chess, checkers, Connect Four, minesweeper and tic-tac-toe. |
+| [Mafia](plugins/mafia.md) | The party game of secret roles, for 5 to 20 players. |
 
 ### Roblox
 
