@@ -43,6 +43,9 @@
 * [Question of the Day](plugins/qotd.md)
 * [Birthdays](plugins/birthdays.md)
 * [Counting](plugins/counting.md)
+* [Streaks](plugins/streaks.md)
+* [Weekly Recap](plugins/weekly-recap.md)
+* [Daily Puzzle](plugins/daily-puzzle.md)
 
 ## Roblox
 

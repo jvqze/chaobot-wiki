@@ -22,6 +22,12 @@ Server owners, Administrators, members with Manage Server and your dashboard man
 
 Reset one member with `/levels reset user:`. To reset everyone, pick **Text** or **Voice** on the dashboard's Leaderboard card and press **Reset text XP** (or voice). Tick the box to clear both. In Discord, run `/levels reset` without a member and confirm. Resetting one track keeps the other, and level roles members already have stay.
 
+## Public leaderboard page
+
+Your server can have its own page on chao.bot with everyone's ranks, levels, streaks and your role rewards. Turn on **Public leaderboard page** on the dashboard's Leveling page and pick an address, like `chao.bot/leaderboard/your-server`. `/rank` and `/leaderboard` then link to it.
+
+It's off until you turn it on, because anyone with the link can see members' names and pictures. A member who doesn't want that can run `/visibility` and pick **Hide**: they keep their rank and show up as "Hidden member".
+
 ## Importing XP from old messages
 
 If leveling was turned on after your server got going, ChaoBot can work out text XP from the messages already sent. Press **Start import** on the dashboard's Leveling page, or run `/levels import` (add `user:` for one member).
@@ -89,3 +95,17 @@ Who can use it: **Everyone**
 | Option | Type | Required | Details |
 | --- | --- | --- | --- |
 | `user` | user | No | Whose rank to show (defaults to you) |
+
+### /visibility
+
+Show or hide your name on this server's public leaderboard page.
+
+Who can use it: **Everyone**
+
+```
+/visibility <name>
+```
+
+| Option | Type | Required | Details |
+| --- | --- | --- | --- |
+| `name` | text | Yes | Whether people on the website can see who you are Choices: `Show`, `Hide`. |

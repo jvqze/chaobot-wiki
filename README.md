@@ -86,6 +86,9 @@ ChaoBot keeps your Discord server safe, organised and active. Moderation, server
 | [Question of the Day](plugins/qotd.md) | A new question for your server every day. |
 | [Birthdays](plugins/birthdays.md) | Celebrate members on their day. |
 | [Counting](plugins/counting.md) | Count as high as you can together. |
+| [Streaks](plugins/streaks.md) | A reason to come back every day. |
+| [Weekly Recap](plugins/weekly-recap.md) | Your server's week in one picture. |
+| [Daily Puzzle](plugins/daily-puzzle.md) | One code to crack a day, the same for everyone. |
 
 ### Roblox
 

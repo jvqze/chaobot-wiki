@@ -6,7 +6,7 @@ generated: "Made by npm run wiki:pages in the ChaoBot repo. Edits here are repla
 
 # Command Reference
 
-ChaoBot has **45 slash commands**. Type `/` in Discord to see them, or use the text prefix (`cb!` by default) where your server has it turned on: `cb!warn @user spamming` runs `/warn`.
+ChaoBot has **48 slash commands**. Type `/` in Discord to see them, or use the text prefix (`cb!` by default) where your server has it turned on: `cb!warn @user spamming` runs `/warn`.
 
 `<option>` is required and `[option]` is optional. Server admins can rename the prefix, turn commands off, or limit them to certain roles and channels on the dashboard's **Commands** page.
 
@@ -40,9 +40,12 @@ ChaoBot has **45 slash commands**. Type `/` in Discord to see them, or use the t
 | [`/leaderboard`](#leaderboard) | Leveling | Everyone | Top members by text or voice level. |
 | [`/levels`](#levels) | Leveling | Manage Server | Manage leveling: set or give XP, reset it, and import it from old messages. |
 | [`/rank`](#rank) | Leveling | Everyone | See your text and voice levels. |
+| [`/visibility`](#visibility) | Leveling | Everyone | Show or hide your name on this server's public leaderboard page. |
 | [`/invites`](#invites) | Invite Tracker | Everyone | See how many people someone has invited. |
 | [`/birthday`](#birthday) | Birthdays | Everyone | Save your birthday once — every server with ChaoBot can celebrate it. |
 | [`/qotd`](#qotd) | Question of the Day | Manage Server | Question of the Day: queue questions for ChaoBot to post, one a day. |
+| [`/streak`](#streak) | Streaks | Everyone | Daily streaks in this server. |
+| [`/puzzle`](#puzzle) | Daily Puzzle | Everyone | Play today's Chaos Code: everyone gets the same code to crack. |
 | [`/poll`](#poll) | Polls | Moderators | Create polls. |
 | [`/giveaway`](#giveaway) | Giveaways | Manage Server | Run giveaways: members enter with a button and ChaoBot draws the winners. |
 | [`/suggest`](#suggest) | Suggestions | Everyone | Suggest something for this server. Everyone can vote on it. |
@@ -507,6 +510,20 @@ Who can use it: **Everyone**
 | --- | --- | --- | --- |
 | `user` | user | No | Whose rank to show (defaults to you) |
 
+### /visibility
+
+Show or hide your name on this server's public leaderboard page.
+
+Who can use it: **Everyone**
+
+```
+/visibility <name>
+```
+
+| Option | Type | Required | Details |
+| --- | --- | --- | --- |
+| `name` | text | Yes | Whether people on the website can see who you are Choices: `Show`, `Hide`. |
+
 ## Invite Tracker
 
 ### /invites
@@ -570,6 +587,40 @@ Who can use it: **Manage Server**
 | `queue` | See the next questions in line. |
 | `remove` | Take a question out of the queue. |
 | `post` | Post the next question now (counts as today's question). |
+
+## Streaks
+
+### /streak
+
+Daily streaks in this server.
+
+Who can use it: **Everyone**
+
+```
+/streak show [user]
+/streak top
+```
+
+| Subcommand | What it does |
+| --- | --- |
+| `show` | See your streak, or someone else's. |
+| `top` | The longest streaks running right now. |
+
+## Daily Puzzle
+
+### /puzzle
+
+Play today's Chaos Code: everyone gets the same code to crack.
+
+Who can use it: **Everyone**
+
+```
+/puzzle [view]
+```
+
+| Option | Type | Required | Details |
+| --- | --- | --- | --- |
+| `view` | text | No | Play (the default), your stats, or how this server is doing today Choices: `Play`, `My stats`, `This server today`. |
 
 ## Polls
 
